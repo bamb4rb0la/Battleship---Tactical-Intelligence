@@ -1,2 +1,19 @@
 # Battleship---Tactical-Intelligence
 ICT project exploring game AI Development
+<img width="3000" height="1688" alt="Battleship_Project_Presentation_Completed-1" src="https://github.com/user-attachments/assets/43917d8f-25ed-44e1-8ced-33e67d25209b" />
+<img width="3000" height="1688" alt="Battleship_Project_Presentation_Completed-2" src="https://github.com/user-attachments/assets/c971bff8-3650-47b5-9a68-0e04f23b2c85" />
+<img width="3000" height="1688" alt="Battleship_Project_Presentation_Completed-3" src="https://github.com/user-attachments/assets/d7bd360e-6b77-4f03-be48-39a67a02ecae" />
+<img width="3000" height="1688" alt="Battleship_Project_Presentation_Completed-4" src="https://github.com/user-attachments/assets/0f68fccf-5bec-45ed-98d6-ad38018afdd1" />
+<img width="3000" height="1688" alt="Battleship_Project_Presentation_Completed-5" src="https://github.com/user-attachments/assets/418122d3-822f-43c0-97f8-aec21d34b753" />
+<img width="3000" height="1688" alt="Battleship_Project_Presentation_Completed-6" src="https://github.com/user-attachments/assets/d3d2895c-8fa5-4140-9102-e37741219672" />
+<img width="3000" height="1688" alt="Battleship_Project_Presentation_Completed-7" src="https://github.com/user-attachments/assets/707ca431-749c-4cc6-bee0-a202521cd1a0" />
+<img width="3000" height="1688" alt="Battleship_Project_Presentation_Completed-8" src="https://github.com/user-attachments/assets/ee6bae6c-8422-4a74-9a15-a387c9893feb" />
+<img width="3000" height="1688" alt="Battleship_Project_Presentation_Completed-9" src="https://github.com/user-attachments/assets/a25b2662-d5a1-499c-ae29-14680ed09866" />
+<img width="3000" height="1688" alt="Battleship_Project_Presentation_Completed-10" src="https://github.com/user-attachments/assets/56377127-5610-442a-9668-e58677db3559" />
+<img width="3000" height="1688" alt="Battleship_Project_Presentation_Completed-11" src="https://github.com/user-attachments/assets/842ff8c1-c937-47bb-be02-a25f4d712995" />
+<img width="3000" height="1688" alt="Battleship_Project_Presentation_Completed-12" src="https://github.com/user-attachments/assets/958f5073-46bf-48d5-b6f7-c37bea7db97f" />
+<img width="3000" height="1688" alt="Battleship_Project_Presentation_Completed-13" src="https://github.com/user-attachments/assets/28b3de17-4c99-4945-a6a1-ca18482e54eb" />
+<img width="3000" height="1688" alt="Battleship_Project_Presentation_Completed-14" src="https://github.com/user-attachments/assets/e48d0794-3cf4-4caa-b41a-24f1bc085408" />
+<img width="3000" height="1688" alt="Battleship_Project_Presentation_Completed-15" src="https://github.com/user-attachments/assets/a3281ece-cf9e-42f3-b9ec-fcf64e84894b" />
+<img width="3000" height="1688" alt="Battleship_Project_Presentation_Completed-16" src="https://github.com/user-attachments/assets/a30ce254-05da-426f-a9b2-366f1116c7a3" />
+<img width="3000" height="1688" alt="Battleship_Project_Presentation_Completed-17" src="https://github.com/user-attachments/assets/22e7dc80-7f32-429d-904e-4a92ebeb2689" />
